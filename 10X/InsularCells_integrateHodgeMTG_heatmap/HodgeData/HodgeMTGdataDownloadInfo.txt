@@ -7,4 +7,3 @@ MTG/human_MTG_2018-06-14_genes-rows.csv
 MTG/human_MTG_2018-06-14_samples-columns.csv
 
 
-The preprocessed data can be download from Zenodo (Hodge_ALM_VISp.h5ad and Hodge_MTG.h5ad).
