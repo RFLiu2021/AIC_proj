@@ -30,9 +30,7 @@ Because of the large file sizes, the processed data files are not included direc
 ------------------------------------------------
 ### Reproduce the analysis figures
 
-After downloading the processed data from Zenodo, place it into the corresponding directories within the GitHub repository's data folders. Then, execute the provided Python notebooks or MATLAB scripts to regenerate the figures.
-
-We constructed the computational models using NEURON (version 8.0). The corresponding hoc scripts are available in the <code>'modelling/'</code> folder, with specific experimental models organized in relevant sub-folders. MATLAB scripts for plotting the figures are located in <code> 'modeling/FigPlot/' </code>. Simulated neuronal traces data are also deposited in **ZENODO**.
+We constructed the computational models using NEURON (version 8.0). The corresponding hoc scripts are available in the <code>'modelling/'</code> folder, with specific experimental models organized in relevant sub-folders. MATLAB scripts for plotting the figures are located in <code> 'modeling/FigPlot/' </code>. 
 
 -------------------------------------------------
 ### Raw data
